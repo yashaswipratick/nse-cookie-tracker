@@ -1,0 +1,1726 @@
+["Oil", "Gas", "Consumable Fuels", "Telecom - Services", "Telecom - Equipment & Accessories", "Realty", "Finance", "Banks", "Healthcare Services", "Healthcare Equipment & Supplies", "Consumer Durables", 
+"IT - Services", "Diversified FMCG", "Diversified", "Media", "Aerospace & Defense",
+"Metals & Minerals Trading", "Ferrous Metals", "Non - Ferrous Metals", "Diversified Metals", "Minerals & Mining", 
+"Cement & Cement Products", "Automobiles", "Auto Components" "Chemicals & Petrochemicals", "Other Construction Materials", 
+"Construction", "Power", "Pharmaceuticals & Biotechnology"]
+
+
+[
+    "Oil",
+    "Gas",
+    "Consumable Fuels",
+    "Telecom - Services",
+    "Telecom - Equipment & Accessories",
+    "Realty",
+    "Banks",
+    "Healthcare Services",
+    "Healthcare Equipment & Supplies",
+    "IT - Services",
+    "IT - Software",
+    "Insurance",
+    "Leisure Services",
+    "Beverages",
+    "Capital Markets",
+    "IT - Hardware",
+    "Transport Services",
+    "Transport Infrastructure",
+    "Financial Technology (Fintech)",
+    "Petroleum Products",
+    "Diversified FMCG",
+    "Diversified",
+    "Media",
+    "Metals & Minerals Trading",
+    "Ferrous Metals",
+    "Non - Ferrous Metals",
+    "Diversified Metals",
+    "Minerals & Mining",
+    "Cement & Cement Products",
+    "Automobiles",
+    "Auto Components",
+    
+    "Other Construction Materials",
+    "Aerospace & Defense",
+    "Finance",
+    "Power",
+
+    "Chemicals & Petrochemicals",
+    "Construction",
+    "Pharmaceuticals & Biotechnology",
+    "Consumer Durables"
+]
+
+
+[
+    {
+        "key": {
+            "key": "Telecom - Equipment & Accessories"
+        },
+        "stocks": [
+            "TEJASNET",
+            "STLTECH",
+            "AKSHOPTFBR",
+            "UMIYA-MRO",
+            "OPTIEMUS",
+            "KAVDEFENCE",
+            "BIRLACABLE",
+            "TNTELE",
+            "ITI"
+        ]
+    },
+    {
+        "key": {
+            "key": "Commercial Services & Supplies"
+        },
+        "stocks": [
+            "INDIQUBE",
+            "SANGHVIMOV",
+            "NESCO",
+            "AWFIS",
+            "A2ZINFRA",
+            "ONEPOINT",
+            "BLUSPRING",
+            "CREATIVE",
+            "SOUTHWEST",
+            "TARACHAND",
+            "TEXINFRA",
+            "CMSINFO",
+            "SAKUMA",
+            "KAPSTON",
+            "AARVI",
+            "ALEMBICLTD",
+            "QUESS",
+            "ALLDIGI",
+            "STCINDIA",
+            "IGIL",
+            "ANIKINDS",
+            "UDS",
+            "SIGIND",
+            "SPCENET",
+            "MMTC",
+            "SHYAMTEL",
+            "ACEINTEG",
+            "KOTHARIPRO"
+        ]
+    },
+    {
+        "key": {
+            "key": "Petroleum Products"
+        },
+        "stocks": [
+            "MRPL",
+            "VEEDOL",
+            "GULFPETRO",
+            "BPCL",
+            "HINDPETRO",
+            "CHENNPETRO",
+            "SOTL",
+            "GULFOILLUB",
+            "GANDHAR",
+            "PANAMAPET",
+            "IOC",
+            "RELIANCE",
+            "CASTROLIND"
+        ]
+    },
+    {
+        "key": {
+            "key": "Food Products"
+        },
+        "stocks": [
+            "HERITGFOOD",
+            "DIAMONDYD",
+            "GODREJAGRO",
+            "BRITANNIA",
+            "EIFFL",
+            "PARAGMILK",
+            "AVANTIFEED",
+            "HATSUN",
+            "EIDPARRY",
+            "MANORAMA",
+            "ZYDUSWELL",
+            "ADFFOODS",
+            "DANGEE",
+            "NESTLEIND",
+            "SANWARIA",
+            "BIKAJI",
+            "COASTCORP",
+            "MUKKA",
+            "GOPAL",
+            "PALASHSECU",
+            "KRISHIVAL",
+            "TASTYBITE",
+            "AJOONI",
+            "FOODSIN",
+            "HMAAGRO",
+            "NARMADA",
+            "SCPL",
+            "DODLA",
+            "MEGASTAR",
+            "BBTC",
+            "VADILALIND",
+            "VENKEYS",
+            "NGIL",
+            "BECTORFOOD",
+            "APEX",
+            "SKMEGGPROD"
+        ]
+    },
+    {
+        "key": {
+            "key": "Household Products"
+        },
+        "stocks": [
+            "LINC",
+            "DOMS",
+            "KOKUYOCMLN",
+            "EVEREADY",
+            "FLAIR",
+            "NIPPOBATRY",
+            "JYOTHYLAB",
+            "AMBICAAGAR",
+            "KSHITIJPOL",
+            "SUNDARAM"
+        ]
+    },
+    {
+        "key": {
+            "key": "Transport Infrastructure"
+        },
+        "stocks": [
+            "JSWINFRA",
+            "MEP",
+            "ADANIPORTS",
+            "GMRAIRPORT"
+        ]
+    },
+    {
+        "key": {
+            "key": "Retailing"
+        },
+        "stocks": [
+            "V2RETAIL",
+            "RETAIL",
+            "RTNINDIA",
+            "FIRSTCRY",
+            "ARVINDFASN",
+            "BCONCEPTS",
+            "MATRIMONY",
+            "CARTRADE",
+            "ETERNAL",
+            "EMIL",
+            "TRENT",
+            "ABFRL",
+            "VMART",
+            "NYKAA",
+            "DIGIDRIVE",
+            "MUFTI",
+            "VMM",
+            "SWIGGY",
+            "STYLEBAAZA"
+        ]
+    },
+    {
+        "key": {
+            "key": "Pharmaceuticals & Biotechnology"
+        },
+        "stocks": [
+            "THEMISMED",
+            "AARTIDRUGS",
+            "VALIANTLAB",
+            "LAURUSLABS",
+            "SANOFI",
+            "BIOFILCHEM",
+            "ALIVUS",
+            "SMSLIFE",
+            "NATCOPHARM",
+            "RPGLIFE",
+            "CIPLA",
+            "HIKAL",
+            "GRANULES",
+            "SAILIFE",
+            "CAPLIPOINT",
+            "NECLIFE",
+            "ORTINGLOBE",
+            "SUPRIYA",
+            "PFIZER",
+            "EMCURE",
+            "MEDICO",
+            "ORCHPHARMA",
+            "GUJTHEM",
+            "ASTRAZEN",
+            "VENUSREM",
+            "SAKAR",
+            "SENORES",
+            "ALKEM",
+            "LASA",
+            "INDOCO",
+            "GLENMARK",
+            "BALPHARMA",
+            "JBCHEPHARM",
+            "JSLL",
+            "SANOFICONR",
+            "AARTIPHARM",
+            "UNICHEMLAB",
+            "WOCKPHARMA",
+            "BLISSGVS",
+            "DCAL",
+            "IOLCP",
+            "PPLPHARMA",
+            "GLAND",
+            "GLAXO"
+        ]
+    },
+    {
+        "key": {
+            "key": "Agricultural Food & other Products"
+        },
+        "stocks": [
+            "SHANTI",
+            "NATHBIOGEN",
+            "DBOL",
+            "SANSTAR",
+            "GULPOLY",
+            "TRIVENI",
+            "UNITEDTEA",
+            "DTIL",
+            "BANARISUG",
+            "RAJSREESUG",
+            "GOKULAGRO",
+            "GAEL",
+            "MAWANASUG",
+            "MAGADSUGAR",
+            "DIL",
+            "MARICO",
+            "SAKHTISUG",
+            "AVADHSUGAR",
+            "ROSSELLIND",
+            "CCL",
+            "KCPSUGIND",
+            "GANGESSECU",
+            "ZUARIIND",
+            "GROBTEA",
+            "INDOUS",
+            "VISHWARAJ",
+            "SUKHJITS",
+            "BSHSL",
+            "KOTARISUG",
+            "SIMBHALS",
+            "GRMOVER",
+            "MKPL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Cigarettes & Tobacco Products"
+        },
+        "stocks": [
+            "VSTIND",
+            "GODFRYPHLP"
+        ]
+    },
+    {
+        "key": {
+            "key": "Paper Forest & Jute Products"
+        },
+        "stocks": [
+            "NRAIL",
+            "MALUPAPER",
+            "PAKKA",
+            "SESHAPAPER",
+            "ORIENTPPR",
+            "RUCHIRA",
+            "SATIA",
+            "WSTCSTPAPR"
+        ]
+    },
+    {
+        "key": {
+            "key": "Other Construction Materials"
+        },
+        "stocks": [
+            "SAHYADRI",
+            "EVERESTIND",
+            "ARISINFRA",
+            "RAMCOIND"
+        ]
+    },
+    {
+        "key": {
+            "key": "Aerospace & Defense"
+        },
+        "stocks": [
+            "ASTRAMICRO",
+            "CYIENTDLM",
+            "PARAS",
+            "AVANTEL",
+            "BEL",
+            "DATAPATTNS",
+            "ZENTEC",
+            "BDL",
+            "GRSE",
+            "IDEAFORGE",
+            "MIDHANI"
+        ]
+    },
+    {
+        "key": {
+            "key": "Personal Products"
+        },
+        "stocks": [
+            "BAJAJCON",
+            "PGHH",
+            "HONASA",
+            "JHS",
+            "GODREJCP",
+            "GILLETTE",
+            "COLPAL",
+            "EMAMILTD",
+            "DABUR",
+            "CUPID"
+        ]
+    },
+    {
+        "key": {
+            "key": "Realty"
+        },
+        "stocks": [
+            "RUSTOMJEE",
+            "ATALREAL",
+            "ANSALAPI",
+            "KALPATARU",
+            "VIPULLTD",
+            "MARATHON",
+            "UNITECH",
+            "AJMERA",
+            "SHRIRAMPPS",
+            "LPDC",
+            "OBEROIRLTY",
+            "EMAMIREAL",
+            "ARVSMART",
+            "KOLTEPATIL",
+            "SOBHA",
+            "GOLDENTOBC",
+            "OMAXE",
+            "SUMIT",
+            "MAHLIFE",
+            "SIL",
+            "TARC",
+            "SURAJEST",
+            "PROZONER",
+            "HDIL",
+            "DLF",
+            "RAYMONDREL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Textiles & Apparels"
+        },
+        "stocks": [
+            "GANECOS",
+            "LIBAS",
+            "LOVABLE",
+            "AARVEEDEN",
+            "MONTECARLO",
+            "CANTABIL",
+            "VIPCLOTHNG",
+            "VARDHACRLC",
+            "ALPSINDUS",
+            "BSL",
+            "SALONA",
+            "KESORAMIND",
+            "AYMSYNTEX",
+            "ALOKINDS",
+            "IRISDOREME",
+            "CENTENKA",
+            "NAHARSPING",
+            "SUTLEJTEX",
+            "WELSPUNLIV",
+            "CELEBRITY",
+            "DOLLAR",
+            "AMBIKCO",
+            "NITINSPIN",
+            "VCL",
+            "MOHITIND",
+            "GLOBE",
+            "AKSHAR",
+            "SPLIL",
+            "SHIVATEX",
+            "BANSWRAS",
+            "MORARJEE",
+            "GINNIFILA",
+            "ARVIND",
+            "TTL",
+            "VTL",
+            "SUPERSPIN",
+            "RUBYMILLS",
+            "MITTAL",
+            "DIGJAMLMTD",
+            "NDL",
+            "SOMATEX",
+            "VINNY",
+            "EASTSILK",
+            "SELMC",
+            "PDSL",
+            "BORANA",
+            "LAXMICOT",
+            "WINSOME",
+            "RSWM",
+            "LAMBODHARA",
+            "LAL",
+            "SGL",
+            "HEADSUP",
+            "SHEKHAWATI"
+        ]
+    },
+    {
+        "key": {
+            "key": "Ferrous Metals"
+        },
+        "stocks": [
+            "VASWANI",
+            "TATASTEEL",
+            "JSL",
+            "SALSTEEL",
+            "NSLNISP",
+            "JSWSTEEL",
+            "KIOCL",
+            "MUKANDLTD",
+            "MANAKSTEEL",
+            "PRAKASH",
+            "SHYAMCENT"
+        ]
+    },
+    {
+        "key": {
+            "key": "Diversified FMCG"
+        },
+        "stocks": [
+            "HINDUNILVR",
+            "ITC",
+            "DAVAN-RE1",
+            "GODAVARIB",
+            "DAVANGERE",
+            "HNDFDS"
+        ]
+    },
+    {
+        "key": {
+            "key": "Financial Technology (Fintech)"
+        },
+        "stocks": [
+            "SUVIDHAA",
+            "INFIBEAM",
+            "PAYTM",
+            "MOBIKWIK",
+            "AGSTRA",
+            "POLICYBZR"
+        ]
+    },
+    {
+        "key": {
+            "key": "Automobiles"
+        },
+        "stocks": [
+            "BAJAJ-AUTO",
+            "MARUTI",
+            "EICHERMOT",
+            "ATHERENERG",
+            "OLAELEC",
+            "PVSL",
+            "FORCEMOT",
+            "TATAMOTORS",
+            "HEROMOTOCO"
+        ]
+    },
+    {
+        "key": {
+            "key": "Healthcare Services"
+        },
+        "stocks": [
+            "RAINBOW",
+            "FORTIS",
+            "KRSNAA",
+            "INDRAMEDCO",
+            "THYROCARE",
+            "YATHARTH",
+            "GPTHEALTH",
+            "SYNGENE",
+            "MAXHEALTH",
+            "INDGN",
+            "ASTERDM",
+            "VIJAYA",
+            "MEDANTA",
+            "AGARWALEYE",
+            "TAKE",
+            "SHALBY",
+            "SUVEN",
+            "JLHL",
+            "SURAKSHA",
+            "ARTEMISMED",
+            "KIMS",
+            "SASTASUNDR",
+            "VIMTALABS",
+            "HCG",
+            "LOTUSEYE",
+            "LALPATHLAB",
+            "APOLLOHOSP",
+            "NH",
+            "METROPOLIS"
+        ]
+    },
+    {
+        "key": {
+            "key": "Transport Services"
+        },
+        "stocks": [
+            "GESHIP",
+            "TRANSWORLD",
+            "TREL",
+            "SVLL",
+            "DJML",
+            "BLUEDART",
+            "WCIL",
+            "ECOSMOBLTY",
+            "SEAMECLTD",
+            "GLOBALVECT",
+            "RITCO",
+            "ASPINWALL",
+            "JETFREIGHT",
+            "CONCOR",
+            "SNOWMAN",
+            "OBCL",
+            "BLACKBUCK",
+            "TOTAL",
+            "ACLGATI",
+            "GATEWAY",
+            "DELHIVERY",
+            "NAVKARCORP",
+            "PATINTLOG",
+            "KERNEX",
+            "TCIEXP",
+            "TVSSCS",
+            "MAHLOG",
+            "ESSARSHPNG",
+            "INDIGO",
+            "ACCURACY",
+            "NECCLTD",
+            "SINDHUTRAD",
+            "AVG",
+            "SICALLOG",
+            "SCI",
+            "TCI",
+            "RIIL",
+            "VRLLOG",
+            "ALLCARGO"
+        ]
+    },
+    {
+        "key": {
+            "key": "Chemicals & Petrochemicals"
+        },
+        "stocks": [
+            "CHEMPLASTS",
+            "ALKYLAMINE",
+            "FAIRCHEMOR",
+            "SUDARSCHEM",
+            "ANDHRSUGAR",
+            "TIRUMALCHM",
+            "SRD",
+            "JGCHEM",
+            "TATACHEM",
+            "SRF",
+            "PLASTIBLEN",
+            "KOTHARIPET",
+            "MANALIPETC",
+            "TATVA",
+            "DEEPAKNTR",
+            "DEEPAKFERT",
+            "KIRIINDUS",
+            "PODDARMENT",
+            "MANORG",
+            "SHK",
+            "PCBL",
+            "LINDEINDIA",
+            "SANGINITA",
+            "BALAMINES",
+            "ELLEN",
+            "ARVEE",
+            "BEPL",
+            "LORDSCHLO",
+            "SPLPETRO",
+            "DDEVPLSTIK",
+            "VINYLINDIA",
+            "AARTIIND",
+            "DIAMINESQ",
+            "VALIANTORG",
+            "TNPETRO",
+            "PASUPTAC",
+            "RAIN",
+            "BHAGERIA",
+            "CHEMFAB",
+            "JAYAGROGN",
+            "HINDCON",
+            "IGPL",
+            "DCW",
+            "FINEORG",
+            "LXCHEM"
+        ]
+    },
+    {
+        "key": {
+            "key": "Power"
+        },
+        "stocks": [
+            "ACMESOLAR",
+            "TATAPOWER",
+            "NHPC",
+            "POWERGRID",
+            "RPOWER",
+            "RTNPOWER",
+            "DPSCLTD",
+            "ADANIGREEN",
+            "CESC",
+            "GREENPOWER",
+            "GIPCL",
+            "KPEL"
+        ]
+    },
+    {
+        "key": {
+            "key": "IT - Hardware"
+        },
+        "stocks": [
+            "MOSCHIP",
+            "TVSELECT",
+            "SMARTLINK",
+            "CONTROLPR",
+            "HCL-INSYS",
+            "EBGNG",
+            "CEREBRAINT",
+            "DLINKINDIA",
+            "NELCO",
+            "RPTECH"
+        ]
+    },
+    {
+        "key": {
+            "key": "Agricultural Commercial & Construction Vehicles"
+        },
+        "stocks": [
+            "ASHOKLEY",
+            "TIL",
+            "ATULAUTO",
+            "INDOFARM",
+            "BEML"
+        ]
+    },
+    {
+        "key": {
+            "key": "Banks"
+        },
+        "stocks": [
+            "BANKINDIA",
+            "ICICIBANK",
+            "IDBI",
+            "UCOBANK",
+            "PNB",
+            "AUBANK",
+            "DHANBANK",
+            "UTKARSHBNK",
+            "HDFCBANK",
+            "BANKBARODA",
+            "AXISBANK",
+            "CUB",
+            "SBIN",
+            "INDUSINDBK",
+            "EQUITASBNK",
+            "IDFCFIRSTB",
+            "SURYODAY",
+            "IOB",
+            "PSB",
+            "UNIONBANK",
+            "UJJIVANSFB",
+            "SOUTHBANK",
+            "DCBBANK",
+            "JSFB",
+            "CENTRALBK",
+            "TMB",
+            "KOTAKBANK",
+            "CSBBANK",
+            "FINOPB",
+            "INDIANB",
+            "FEDERALBNK",
+            "CAPITALSFB",
+            "KTKBANK",
+            "RBLBANK",
+            "KARURVYSYA",
+            "MAHABANK",
+            "BANDHANBNK",
+            "CANBK",
+            "ESAFSFB",
+            "YESBANK"
+        ]
+    },
+    {
+        "key": {
+            "key": "Capital Markets"
+        },
+        "stocks": [
+            "UTIAMC",
+            "CARERATING",
+            "MCX",
+            "KHANDSE",
+            "INVENTURE",
+            "5PAISA",
+            "DOLATALGO",
+            "DAMCAPITAL",
+            "GEOJITFSL",
+            "DBSTOCKBRO",
+            "KEYFINSERV",
+            "BSE",
+            "ABSLAMC",
+            "IIFLCAPS",
+            "SHAREINDIA",
+            "HYBRIDFIN",
+            "CAMS",
+            "ANANDRATHI",
+            "21STCENMGM",
+            "INDBANK",
+            "CDSL",
+            "KFINTECH",
+            "NUVAMA",
+            "INDOTHAI",
+            "ONELIFECAP",
+            "SMCGLOBAL",
+            "ICRA",
+            "EMKAY",
+            "360ONE",
+            "ANGELONE",
+            "ALMONDZ",
+            "MASTERTR",
+            "PRUDENT",
+            "IVC",
+            "BIRLAMONEY",
+            "MOTILALOFS",
+            "MONARCH",
+            "HDFCAMC",
+            "STEELCITY",
+            "NAM-INDIA",
+            "IEX",
+            "ARIHANTCAP"
+        ]
+    },
+    {
+        "key": {
+            "key": "Non - Ferrous Metals"
+        },
+        "stocks": [
+            "ARFIN",
+            "MMP",
+            "HINDCOPPER",
+            "HINDZINC",
+            "NATIONALUM",
+            "MANAKALUCO",
+            "MAANALU",
+            "HINDALCO",
+            "BHAGYANGR"
+        ]
+    },
+    {
+        "key": {
+            "key": "Construction"
+        },
+        "stocks": [
+            "HGINFRA",
+            "ITDCEM",
+            "BANKA",
+            "JKIL",
+            "LT",
+            "TARMAT",
+            "KRIDHANINF",
+            "PATELENG",
+            "SRM",
+            "DBL",
+            "ISGEC",
+            "SPMLINFRA",
+            "GRINFRA",
+            "MBLINFRA",
+            "MBEL",
+            "NAVKARURB",
+            "TPHQ",
+            "SEPC",
+            "KEC",
+            "SUPREMEINF",
+            "LIKHITHA",
+            "KPIL",
+            "MOLDTECH",
+            "USK",
+            "SEMAC",
+            "NCC",
+            "PSPPROJECT",
+            "RKEC",
+            "AFCONS",
+            "BGRENERGY",
+            "VPRPL",
+            "HECPROJECT",
+            "DBEIL",
+            "GARUDA",
+            "TICL",
+            "GAYAPROJ",
+            "GLOBECIVIL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Beverages"
+        },
+        "stocks": [
+            "RADICO",
+            "VBL",
+            "BCLIND",
+            "RKDL",
+            "GLOBUSSPR",
+            "GMBREW",
+            "UNITDSPR",
+            "SULA",
+            "INDIAGLYCO",
+            "IFBAGRO",
+            "TI",
+            "ABDL",
+            "PICCADIL",
+            "ASALCBR",
+            "SDBL",
+            "UBL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Diversified Metals"
+        },
+        "stocks": [
+            "POCL",
+            "VEDL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Industrial Products"
+        },
+        "stocks": [
+            "UFLEX",
+            "GRINDWELL",
+            "ELGIRUBCO",
+            "EPL",
+            "WORTH",
+            "HBLENGINE",
+            "MSPL",
+            "NELCAST",
+            "ELECTHERM",
+            "TPLPLASTEH",
+            "UNIVCABLES",
+            "STEELCAS",
+            "MAHASTEEL",
+            "ESABINDIA",
+            "TINNARUBR",
+            "HITECH",
+            "GALLANTT",
+            "AERONEU",
+            "STEELXIND",
+            "SUPREMEIND",
+            "GRAPHITE",
+            "PTCIL",
+            "JINDALPOLY",
+            "KEI",
+            "MALLCOM",
+            "KIRLOSBROS",
+            "MANINDS",
+            "WENDT",
+            "RMDRIP",
+            "APCOTEXIND",
+            "PRAKASHSTL",
+            "POLYCAB",
+            "LATTEYS",
+            "ANTGRAPHIC",
+            "SMLT",
+            "RAJMET",
+            "KRN",
+            "PARACABLES",
+            "MANAKSIA",
+            "HISARMETAL",
+            "DENORA",
+            "TIMETECHNO",
+            "JINDALSAW",
+            "MICEL",
+            "KIRLPNU",
+            "QUADFUTURE",
+            "ORICONENT",
+            "RUBFILA",
+            "KSB",
+            "KANPRPLA",
+            "GOODLUCK",
+            "HINDNATGLS",
+            "KSL",
+            "AEROENTER",
+            "SAMBHV",
+            "RATNAVEER",
+            "AMDIND",
+            "FINPIPE",
+            "KRITI",
+            "APOLLOPIPE",
+            "KIRLOSENG",
+            "RAMASTEEL",
+            "SHREERAMA",
+            "COMSYN",
+            "INGERRAND",
+            "PRINCEPIPE",
+            "RRKABEL",
+            "CARBORUNIV",
+            "JISLDVREQS",
+            "AEROFLEX",
+            "HARIOMPIPE",
+            "JISLJALEQS",
+            "TIIL",
+            "VENUSPIPES"
+        ]
+    },
+    {
+        "key": {
+            "key": "Industrial Manufacturing"
+        },
+        "stocks": [
+            "HONDAPOWER",
+            "ATAM",
+            "LOKESHMACH",
+            "CENTUM",
+            "MACPOWER",
+            "BAJAJINDEF",
+            "MAMATA",
+            "TRF",
+            "INTLCONV",
+            "JNKINDIA",
+            "PITTIENG",
+            "ANUP",
+            "GMMPFAUDLR",
+            "THEJO",
+            "SHANTIGEAR",
+            "MAZDA",
+            "KABRAEXTRU",
+            "RAJOOENG",
+            "PREMIER",
+            "JWL",
+            "RVTH",
+            "PRAJIND",
+            "AARON",
+            "LLOYDSENGG",
+            "TITAGARH",
+            "GUJAPOLLO",
+            "TEGA",
+            "MANUGRAPH",
+            "ICEMAKE",
+            "UNIDT",
+            "WINDMACHIN",
+            "EIMCOELECO",
+            "GALAPREC",
+            "CROWN",
+            "SOMICONVEY",
+            "SGLTL",
+            "HONAUT",
+            "HPL",
+            "KANORICHEM",
+            "MAZDOCK",
+            "HLEGLAS",
+            "DYNAMATECH",
+            "TEXRAIL",
+            "PENIND",
+            "HERCULES",
+            "DUCON",
+            "SPECTRUM",
+            "EKC",
+            "MARINE",
+            "MAHEPC",
+            "KAYNES",
+            "HIRECT",
+            "WALCHANNAG",
+            "INDIANHUME",
+            "CPPLUS",
+            "DEEDEV",
+            "JASH",
+            "HMT",
+            "JYOTICNC",
+            "LMW",
+            "COCHINSHIP",
+            "SYRMA",
+            "SALASAR",
+            "AFFORDABLE"
+        ]
+    },
+    {
+        "key": {
+            "key": "Media"
+        },
+        "stocks": [
+            "ONMOBILE",
+            "CYBERMEDIA",
+            "DBCORP",
+            "RKSWAMY",
+            "HTMEDIA",
+            "SANDESH",
+            "SAMBHAAV",
+            "VERTOZ",
+            "DNAMEDIA",
+            "JAGRAN",
+            "DGCONTENT",
+            "HMVL",
+            "SIGNPOST",
+            "SABEVENTS"
+        ]
+    },
+    {
+        "key": {
+            "key": "Finance"
+        },
+        "stocks": [
+            "SHRIRAMFIN",
+            "CREDITACC",
+            "IRFC",
+            "HDBFS",
+            "CONSOFINVT",
+            "CHOLAHLDNG",
+            "PNBGILTS",
+            "JIOFIN",
+            "DCMFINSERV",
+            "SILINV",
+            "IREDA",
+            "TRU",
+            "MUTHOOTCAP",
+            "TFL",
+            "HUDCO",
+            "SUMMITSEC",
+            "PRIMESECU",
+            "CHOICEIN",
+            "NAGREEKCAP",
+            "HOMEFIRST",
+            "MUFIN",
+            "SCILAL",
+            "CENTRUM",
+            "MUTHOOTMF",
+            "WELINV",
+            "IITL",
+            "POONAWALLA",
+            "LTF",
+            "PAISALO",
+            "SUNDARMHLD",
+            "DHUNINV",
+            "IIFL",
+            "CHOLAFIN",
+            "STARTECK",
+            "JMFINANCIL",
+            "GLFL",
+            "RELIABLE",
+            "DELPHIFX",
+            "OSWALGREEN",
+            "MUTHOOTFIN",
+            "CGCL",
+            "VLSFINANCE",
+            "MASFIN",
+            "HEXATRADEX",
+            "AIIL",
+            "AAVAS",
+            "AADHARHFC",
+            "SATIN",
+            "VHL",
+            "JPOLYINVST",
+            "NBIFIN",
+            "BLAL",
+            "CAPTRUST",
+            "SPANDANA",
+            "MCL",
+            "PARASPETRO",
+            "TVSHLTD",
+            "BAIDFIN",
+            "NORTHARC",
+            "EDELWEISS",
+            "SAMMAANCAP"
+        ]
+    },
+    {
+        "key": {
+            "key": "Gas"
+        },
+        "stocks": [
+            "MGL",
+            "ATGL",
+            "GSPL",
+            "GAIL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Diversified"
+        },
+        "stocks": [
+            "3MINDIA",
+            "TTKHLTCARE",
+            "BALMLAWRIE",
+            "DCMSHRIRAM",
+            "DVL",
+            "MAHESHWARI",
+            "GODREJIND"
+        ]
+    },
+    {
+        "key": {
+            "key": "Other Consumer Services"
+        },
+        "stocks": [
+            "GTECJAINX",
+            "KEEPLEARN",
+            "NIITMTS",
+            "COMPUSOFT",
+            "ZEELEARN",
+            "CPCAP",
+            "NIITLTD",
+            "VERANDA",
+            "APTECHT",
+            "GLOBAL",
+            "TOUCHWOOD",
+            "CLEDUCATE",
+            "SIS",
+            "MTEDUCARE",
+            "UMESLTD",
+            "LCCINFOTEC",
+            "TREEHOUSE",
+            "MPSLTD"
+        ]
+    },
+    {
+        "key": {
+            "key": "Insurance"
+        },
+        "stocks": [
+            "LICI",
+            "NIACL",
+            "MEDIASSIST",
+            "ICICIGI",
+            "ICICIPRULI",
+            "GODIGIT",
+            "MFSL",
+            "HDFCLIFE",
+            "STARHEALTH",
+            "SBILIFE",
+            "NIVABUPA",
+            "GICRE"
+        ]
+    },
+    {
+        "key": {
+            "key": "Leisure Services"
+        },
+        "stocks": [
+            "DELTACORP",
+            "THELEELA",
+            "IRCTC",
+            "COFFEEDAY",
+            "TGBHOTELS",
+            "RBA",
+            "EASEMYTRIP",
+            "TAJGVK",
+            "CHALET",
+            "VHLTD",
+            "HLVLTD",
+            "DBREALTY",
+            "CCHHL",
+            "AHLEAST",
+            "ADVANIHOTR",
+            "KAUSHALYA",
+            "MHRIL",
+            "TBOTEK",
+            "HAVISHA",
+            "KAMATHOTEL",
+            "SAMHI",
+            "ITCHOTELS",
+            "INDHOTEL",
+            "SPECIALITY",
+            "SAPPHIRE",
+            "BLS",
+            "ITDC",
+            "BRIGHOTEL",
+            "JUBLFOOD",
+            "EIHOTEL",
+            "IXIGO",
+            "WESTLIFE",
+            "RHL",
+            "BARBEQUE",
+            "ROHLTD",
+            "ASIANHOTNR",
+            "ORIENTHOT",
+            "BLUECOAST",
+            "EIHAHOTELS",
+            "VENTIVE",
+            "APOLSINHOT",
+            "PARKHOTELS",
+            "BYKE",
+            "IMAGICAA",
+            "TRAVELFOOD",
+            "JUNIPER",
+            "LEMONTREE",
+            "DEVYANI",
+            "WONDERLA",
+            "THOMASCOOK",
+            "KAYA",
+            "SINCLAIR",
+            "YATRA"
+        ]
+    },
+    {
+        "key": {
+            "key": "IT - Services"
+        },
+        "stocks": [
+            "EMUDHRA",
+            "AIRAN",
+            "ORIENTTECH",
+            "BLSE",
+            "ASMS",
+            "KELLTONTEC",
+            "BCG",
+            "NPST",
+            "DSSL",
+            "ZAGGLE",
+            "VLEGOV",
+            "DCM",
+            "IZMO",
+            "SASKEN",
+            "INTENTECH",
+            "BBOX",
+            "SIGMA",
+            "DIGITIDE",
+            "E2E",
+            "PANACHE",
+            "DEVIT",
+            "GVPTECH",
+            "PALREDTEC"
+        ]
+    },
+    {
+        "key": {
+            "key": "Metals & Minerals Trading"
+        },
+        "stocks": [
+            "ARENTERP",
+            "LLOYDSE-RE",
+            "LLOYDSENT",
+            "NRL",
+            "ASHOKAMET",
+            "ADANIENT"
+        ]
+    },
+    {
+        "key": {
+            "key": "Consumer Durables"
+        },
+        "stocks": [
+            "PNGJL",
+            "RELAXO",
+            "KHAITANLTD",
+            "KANANIIND",
+            "CERA",
+            "VAIBHAVGBL",
+            "PILITA",
+            "WHIRLPOOL",
+            "LEXUS",
+            "LYPSAGEMS",
+            "SENCO",
+            "BAJAJELEC",
+            "EXXARO",
+            "INDIGOPNTS",
+            "ELIN",
+            "TBZ",
+            "TITAN",
+            "CROMPTON",
+            "EPACK",
+            "ALLTIME",
+            "REGENCERAM",
+            "HINDWAREAP",
+            "BPL",
+            "VETO",
+            "RADHIKAJWE",
+            "STANLEY",
+            "VIPIND",
+            "SHANTIGOLD",
+            "MURUDCERA",
+            "GSLSU",
+            "VOLTAS",
+            "NIRAJISPAT",
+            "KAJARIACER",
+            "GREENLAM",
+            "SFL",
+            "AKZOINDIA",
+            "STYLAMIND",
+            "AIROLAM",
+            "SYMPHONY",
+            "HAVELLS",
+            "BIL",
+            "ETHOSLTD",
+            "WIPL",
+            "THANGAMAYL",
+            "BLUESTARCO",
+            "REDTAPE",
+            "SOMANYCERA",
+            "DIXON",
+            "KHADIM",
+            "STOVEKRAFT",
+            "ZENITHEXPO",
+            "RBZJEWEL",
+            "GREENPLY",
+            "CELLO",
+            "ASIANTILES"
+        ]
+    },
+    {
+        "key": {
+            "key": "Electrical Equipment"
+        },
+        "stocks": [
+            "KECL",
+            "TDPOWERSYS",
+            "AZAD",
+            "INDOTECH",
+            "DIACABS",
+            "SUZLON",
+            "SURANASOL",
+            "BBL",
+            "RELTD",
+            "SERVOTECH",
+            "WEBELSOLAR",
+            "NITIRAJ",
+            "URJA",
+            "AVALON",
+            "INOXWIND",
+            "MODISONLTD",
+            "ENRIN",
+            "RISHABH"
+        ]
+    },
+    {
+        "key": {
+            "key": "Healthcare Equipment & Supplies"
+        },
+        "stocks": [
+            "LAXMIDENTL",
+            "FISCHER",
+            "TARSONS",
+            "NURECA",
+            "POLYMED"
+        ]
+    },
+    {
+        "key": {
+            "key": "Printing & Publication"
+        },
+        "stocks": [
+            "NAVNETEDUL",
+            "SCHAND",
+            "REPRO"
+        ]
+    },
+    {
+        "key": {
+            "key": "Consumable Fuels"
+        },
+        "stocks": [
+            "COALINDIA",
+            "ANMOL",
+            "SANDUMA"
+        ]
+    },
+    {
+        "key": {
+            "key": "Oil"
+        },
+        "stocks": [
+            "AEGISVOPAK",
+            "OILCOUNTUB",
+            "ASIANENE",
+            "HINDOILEXP",
+            "DEEPINDS",
+            "AAKASH",
+            "ALPHAGEO",
+            "ABAN",
+            "JINDRILL",
+            "OIL",
+            "SELAN",
+            "DOLPHIN",
+            "PRABHA",
+            "GANESHBE",
+            "ONGC"
+        ]
+    },
+    {
+        "key": {
+            "key": "Engineering Services"
+        },
+        "stocks": [
+            "KMEW",
+            "DREDGECORP"
+        ]
+    },
+    {
+        "key": {
+            "key": "Auto Components"
+        },
+        "stocks": [
+            "SHRIPISTON",
+            "MRF",
+            "MMFL",
+            "ASAL",
+            "GABRIEL",
+            "SANDHAR",
+            "LUMAXTECH",
+            "SUNDRMBRAK",
+            "SHARDAMOTR",
+            "NDRAUTO",
+            "SETCO",
+            "TALBROAUTO",
+            "SJS",
+            "RACLGEAR",
+            "UCAL",
+            "SCHAEFFLER",
+            "CIEINDIA",
+            "BHARATSE",
+            "RAJRATAN",
+            "HINDCOMPOS",
+            "HITECHGEAR",
+            "JBMA",
+            "UNIPARTS",
+            "MUNJALSHOW",
+            "CARRARO",
+            "JKTYRE",
+            "DIVGIITTS",
+            "MINDACORP",
+            "SUNDRMFAST",
+            "ASAHIINDIA",
+            "CEATLTD",
+            "NRBBEARING",
+            "IMPAL"
+        ]
+    },
+    {
+        "key": {
+            "key": "Fertilizers & Agrochemicals"
+        },
+        "stocks": [
+            "SHIVALIK",
+            "SHARDACROP",
+            "IGCL",
+            "ZUARI",
+            "NACLIND",
+            "GSFC",
+            "BAYERCROP",
+            "MOL",
+            "INSECTICID",
+            "BHARATRAS",
+            "BOHRAIND",
+            "PUNJABCHEM",
+            "PIIND",
+            "UPL",
+            "SPIC",
+            "RAMAPHO",
+            "NOVAAGRI",
+            "NFL",
+            "MADRASFERT",
+            "SUMICHEM",
+            "MANGCHEFER",
+            "KHAICHEM",
+            "BESTAGRO",
+            "RALLIS"
+        ]
+    },
+    {
+        "key": {
+            "key": "Cement & Cement Products"
+        },
+        "stocks": [
+            "PRSMJOHNSN",
+            "JSWCEMENT",
+            "BVCL",
+            "NCLIND",
+            "SAGCEM",
+            "APCL",
+            "AMBUJACEM",
+            "DECCANCE",
+            "SAURASHCEM",
+            "SANGHIIND",
+            "KCP",
+            "SHREDIGCEM",
+            "UDAICEMENT"
+        ]
+    },
+    {
+        "key": {
+            "key": "Entertainment"
+        },
+        "stocks": [
+            "BAGFILMS",
+            "PVRINOX",
+            "PNC",
+            "ORTEL",
+            "GTPL",
+            "SABTNL",
+            "TVVISION",
+            "RADIOCITY",
+            "BALAJITELE",
+            "CINELINE",
+            "TVTODAY",
+            "CINEVISTA",
+            "NEXTMEDIA",
+            "SHEMAROO",
+            "MUKTAARTS",
+            "SUNTV",
+            "ZEEMEDIA",
+            "NDTV",
+            "NAZARA",
+            "UFO",
+            "RAJTV",
+            "DISHTV",
+            "PFOCUS",
+            "SITINET",
+            "TIPSFILMS",
+            "DEN",
+            "ENIL",
+            "TIPSMUSIC",
+            "BTML",
+            "HATHWAY",
+            "CREATIVEYE",
+            "SILLYMONKS",
+            "RADAAN",
+            "ZEEL",
+            "NETWORK18",
+            "SAREGAMA"
+        ]
+    },
+    {
+        "key": {
+            "key": "Telecom - Services"
+        },
+        "stocks": [
+            "VINDHYATEL",
+            "MTNL",
+            "BHARTIARTL",
+            "ROUTE",
+            "TATACOMM",
+            "BHARTIHEXA",
+            "HFCL",
+            "RCOM",
+            "GTLINFRA",
+            "UNIINFO",
+            "IDEA",
+            "SUYOG",
+            "MEGASOFT",
+            "TTML",
+            "RAILTEL",
+            "GTL",
+            "INDUSTOWER"
+        ]
+    },
+    {
+        "key": {
+            "key": "IT - Software"
+        },
+        "stocks": [
+            "3IINFOLTD",
+            "SUBEXLTD",
+            "RATEGAIN",
+            "EQUIPPP",
+            "TANLA",
+            "SOFTTECH",
+            "MINDTECK",
+            "KSOLVES",
+            "LTIM",
+            "LATENTVIEW",
+            "RSSOFTWARE",
+            "WIPRO",
+            "CURAA",
+            "HEXT",
+            "NINSYS",
+            "INFOBEAN",
+            "INFY",
+            "QUICKHEAL",
+            "ORCHASP",
+            "TREJHARA",
+            "BSOFT",
+            "KPITTECH",
+            "XELPMOC",
+            "DCI",
+            "HCLTECH",
+            "63MOONS",
+            "AURIONPRO",
+            "IRIS",
+            "MAPMYINDIA",
+            "INNOVANA",
+            "NUCLEUS",
+            "TECHM",
+            "MPHASIS",
+            "CYBERTECH",
+            "NEWGEN",
+            "SAKSOFT",
+            "VIRINCHI",
+            "TCS",
+            "SILVERTUC",
+            "XCHANGING",
+            "SECMARK",
+            "TATAELXSI",
+            "ACCELYA",
+            "RAMCOSYS",
+            "TRIGYN",
+            "MCLOUD",
+            "OFSS",
+            "COFORGE",
+            "CALSOFT",
+            "INTELLECT",
+            "PERSISTENT",
+            "GOLDTECH",
+            "SONATSOFTW",
+            "ZENSARTECH",
+            "XTGLOBAL",
+            "HAPPSTMNDS",
+            "CTE",
+            "DRCSYSTEMS",
+            "MASTEK",
+            "UNIECOM"
+        ]
+    },
+    {
+        "key": {
+            "key": "Minerals & Mining"
+        },
+        "stocks": [
+            "MOIL",
+            "ORISSAMINE",
+            "GRAVITA",
+            "20MICRONS",
+            "ASHAPURMIN",
+            "LLOYDSME",
+            "GMDCLTD",
+            "NMDC",
+            "GOACARBON"
+        ]
+    },
+    {
+        "key": {
+            "key": "Other Utilities"
+        },
+        "stocks": [
+            "EMSLIMITED",
+            "DENTA",
+            "WABAG",
+            "RACE",
+            "AWHCL",
+            "JITFINFRA",
+            "EIEL",
+            "CEWATER",
+            "IONEXCHANG"
+        ]
+    }
+]
